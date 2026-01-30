@@ -1,0 +1,15 @@
+# Google Sheets
+SPREADSHEET_ID=146bOmWbu5t2ei5qeAj8dJc2kfNx9qzc0nxjisxsjmrU
+SHEET_NAME=ESCALA_2026
+RANGE=A3:E2000
+
+# WhatsApp
+DEFAULT_DDI=55
+
+# Modo teste (opcional)
+# Se preencher, força envio para este número SEM olhar a planilha (ex: 5585997968284)
+TEST_PHONE=
+
+# Para simular a data (opcional)
+# Ex: 30/01/2026
+FAKE_TODAY=
